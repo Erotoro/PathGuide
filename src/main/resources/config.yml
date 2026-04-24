@@ -1,0 +1,172 @@
+# PathGuide main configuration
+# This plugin is built around vanilla-style navigation.
+# It does not provide teleportation, minimaps, or warp mechanics.
+
+general:
+  # Main language used for all player-facing messages.
+  # Available by default: en, ru, ua
+  locale: en
+
+  # Prefix shown in messages where the plugin chooses to prepend one.
+  # Keep this short and readable in chat.
+  chat-prefix-enabled: true
+
+  # If true, admins with permission pathguide.admin.update receive
+  # a notification on join when a new version is available.
+  # This is the only update-related setting exposed to server admins.
+  update-notifications-enabled: true
+
+storage:
+  # Supported values:
+  # - SQLITE
+  # - MYSQL
+  #
+  # SQLite is recommended for most single-server setups.
+  type: SQLITE
+
+  sqlite:
+    file: pathguide.db
+
+  mysql:
+    host: 127.0.0.1
+    port: 3306
+    database: pathguide
+    username: change-me
+    password: change-me
+    # NOT YET IMPLEMENTED — this setting has no effect in the current version
+    table-prefix: pg_
+
+landmarks:
+  creation:
+    # Master switch for command-based landmark creation.
+    # NOT YET IMPLEMENTED — this setting has no effect in the current version
+    command-creation-enabled: true
+
+    # Master switch for sign-based landmark creation.
+    sign-registration-enabled: true
+
+    # If true, player limits may be increased later through permission-based logic.
+    # If false, only the fixed max-landmarks-per-player value is used.
+    # NOT YET IMPLEMENTED — this setting has no effect in the current version
+    permission-based-limits: false
+
+    # Fixed per-player cap for all owned landmarks.
+    # Set to -1 to disable the fixed cap entirely.
+    # NOT YET IMPLEMENTED — this setting has no effect in the current version
+    max-landmarks-per-player: 100
+
+    # Whether private landmarks are available at all.
+    private-landmarks-enabled: true
+
+    # Default visibility used by /path create <name>.
+    # Supported values: PRIVATE, PUBLIC
+    command-default-visibility: PRIVATE
+
+    # Default visibility used when a [Landmark] sign registers successfully.
+    # Supported values: PRIVATE, PUBLIC
+    sign-default-visibility: PUBLIC
+
+  uniqueness:
+    # Public landmarks must be globally unique by normalized comparison name.
+    public-global-unique: true
+
+    # Private landmarks must be unique per owner by normalized comparison name.
+    private-per-owner-unique: true
+
+  naming:
+    # Visible name length rules before normalization.
+    min-length: 3
+    max-length: 32
+    # Landmark names must be a single word. Spaces are not allowed.
+    max-words: 1
+    max-word-length: 16
+
+    # Allowed characters for the stored landmark name.
+    # This should remain readable for players and signs.
+    allowed-characters: "^[a-zA-Z0-9 _\\-']+$"
+
+  normalization:
+    # Storage normalization always lowercases, trims, and collapses repeated spaces.
+    # This option additionally strips symbols for duplicate/filter comparisons.
+    strip-symbols-for-comparison: true
+
+  signs:
+    # Sign header checked on the first line.
+    # Example:
+    # [Landmark]
+    # Market
+    header:
+      - "[Landmark]"
+
+  listing:
+    # Number of entries shown per page in /path list.
+    page-size: 10
+
+    # If true, /path list is oriented around publicly discoverable landmarks first.
+    # Private landmarks owned by the player should still remain accessible to that player.
+    # NOT YET IMPLEMENTED — this setting has no effect in the current version
+    public-first: true
+
+    # If true, landmark entries in /path list can be clicked to run /path find <name>.
+    clickable-list-enabled: true
+
+    # If true, landmark entries in /path list show a hover card with details.
+    hover-details-enabled: true
+
+    # If true, the hover card includes exact landmark coordinates.
+    hover-show-coordinates: true
+
+    # If true, the hover card includes the landmark owner.
+    hover-show-owner: true
+
+  markers:
+    # If true, breaking a registered sign/block removes the linked landmark automatically.
+    # NOT YET IMPLEMENTED — this setting has no effect in the current version
+    unregister-on-marker-break: true
+
+  worlds:
+    # Players cannot create landmarks in these worlds.
+    # NOT YET IMPLEMENTED — this setting has no effect in the current version
+    blocked-for-creation: []
+
+    # Players cannot start navigation to landmarks in these worlds.
+    # NOT YET IMPLEMENTED — this setting has no effect in the current version
+    blocked-for-navigation-target: []
+
+navigation:
+  # Enables compass guidance while a route is active.
+  compass-enabled: true
+
+  # Enables action bar direction + distance updates while a route is active.
+  action-bar-enabled: true
+
+  # Update interval in ticks for navigation refreshes.
+  # 20 ticks = 1 second.
+  update-interval-ticks: 20
+
+  # Distance in blocks at which a player is considered to have arrived.
+  arrival-radius: 6.0
+
+  # If true, an active route stops when the player changes world.
+  # NOT YET IMPLEMENTED — this setting has no effect in the current version
+  stop-on-world-change: true
+
+  # If true, players may only navigate to landmarks in their current world.
+  # This keeps compass behavior vanilla-consistent.
+  # NOT YET IMPLEMENTED — this setting has no effect in the current version
+  current-world-only: true
+
+  # If true, PathGuide will stop routes when the target world becomes unusable.
+  # NOT YET IMPLEMENTED — this setting has no effect in the current version
+  stop-if-target-world-unavailable: true
+
+performance:
+  # Future-facing toggle for more aggressive caching if needed.
+  # Leave enabled for normal production use.
+  # NOT YET IMPLEMENTED — this setting has no effect in the current version
+  cache-landmark-lookups: true
+
+  # Future-facing guardrail for very large servers.
+  # Keep enabled unless debugging.
+  # NOT YET IMPLEMENTED — this setting has no effect in the current version
+  cache-update-check-results: true

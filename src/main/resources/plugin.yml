@@ -1,0 +1,72 @@
+name: PathGuide
+main: com.pathguide.bootstrap.PathGuidePlugin
+version: ${project.version}
+api-version: '1.21'
+folia-supported: true
+authors:
+  - Erotoro
+description: Lightweight vanilla-friendly landmark navigation for SMP servers. Create landmarks, share directions, and travel there yourself.
+
+commands:
+  path:
+    description: Main PathGuide command for landmark navigation and management.
+    usage: /path <find|goto|death|stop|list|create|remove|rename|privacy|info|share>
+    permission: pathguide.use
+    permission-message: ''
+    aliases:
+      - pg
+      - guide
+      - paths
+      - landmarks
+  pathadmin:
+    description: Administrative PathGuide commands.
+    usage: /pathadmin <reload|updates|remove|inspect>
+    permission: pathguide.admin
+    permission-message: ''
+
+permissions:
+  pathguide.use:
+    description: Access to the /path command namespace
+    default: true
+  pathguide.find:
+    description: Use /path find and /path stop, clickable navigation in list
+    default: true
+  pathguide.list:
+    description: Use /path list
+    default: true
+  pathguide.info:
+    description: Use /path info
+    default: true
+  pathguide.goto:
+    description: Use /path goto
+    default: false
+  pathguide.death:
+    description: Use /path death
+    default: false
+  pathguide.create:
+    description: Create landmarks via command and signs
+    default: false
+  pathguide.create.public:
+    description: Create public landmarks or switch landmark to public
+    default: false
+  pathguide.create.private:
+    description: Create private landmarks or switch landmark to private
+    default: false
+  pathguide.remove.own:
+    description: Remove own landmarks
+    default: false
+  pathguide.rename.own:
+    description: Rename own landmarks
+    default: false
+  pathguide.privacy.own:
+    description: Change visibility of own landmarks
+    default: false
+  pathguide.share:
+    description: Share landmarks with other players
+    default: false
+  pathguide.admin:
+    description: Access to /pathadmin commands (reload/remove/inspect)
+    default: op
+  pathguide.admin.update:
+    description: Use /pathadmin updates and receive update notifications on join
+    default: op

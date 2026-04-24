@@ -1,0 +1,152 @@
+﻿general:
+  prefix: "<gray>[</gray><gold>PathGuide</gold><gray>]</gray> <gray>• </gray>"
+  no-permission: "<red>You do not have permission for this action.</red>"
+  player-only: "<red>This command is available only to players.</red>"
+  invalid-usage: "<yellow>Invalid usage.</yellow>"
+
+reload:
+  success: "<green>Configuration reloaded.</green>"
+  failure: "<red>Reload could not be completed.</red> <gray>Check console logs.</gray>"
+
+update:
+  no-link: "no public release link"
+  available: "<yellow>New PathGuide version is available.</yellow>"
+  current-line: "<gray>Current:</gray> <gold>{current}</gold>"
+  latest-line: "<gray>Latest:</gray> <gold>{latest}</gold>"
+  link-line: "<gray>Link:</gray> <gold>{link}</gold>"
+  summary-line: "<gray>Summary:</gray> <gray>{summary}</gray>"
+  notification:
+    available: "<yellow>Update available.</yellow> <gray>Current:</gray> <gold>{current}</gold> <gray>• Latest:</gray> <gold>{latest}</gold> <gray>• Link:</gray> <gold>{url}</gold>"
+
+landmark:
+  created: "<green>Landmark created:</green> <aqua>{name}</aqua>"
+  removed: "<green>Landmark removed:</green> <aqua>{name}</aqua>"
+  renamed: "<green>Landmark renamed:</green> <aqua>{name}</aqua>"
+  privacy-updated: "<green>Visibility updated:</green> <aqua>{name}</aqua> <gray>→</gray> <gray>{visibility}</gray>"
+  duplicate-name: "<red>Name is already in use:</red> <aqua>{term}</aqua>"
+  blocked-name: "<red>This name is blocked by server rules.</red>"
+  reserved-name: "<red>This name is reserved.</red>"
+  invalid-name: "<red>Invalid landmark name.</red>"
+  not-found: "<red>No landmark found:</red> <aqua>{name}</aqua>"
+  not-found-generic: "<red>Landmark not found.</red>"
+  marker-occupied: "<red>This marker block is already bound to another landmark.</red>"
+  max-reached: "<red>You reached your landmark limit on this server.</red>"
+  private-disabled: "<yellow>Private landmarks are disabled on this server.</yellow>"
+  create-disabled: "<yellow>Landmark creation is currently disabled.</yellow>"
+  world-blocked: "<yellow>Landmarks cannot be used in this world:</yellow> <gold>{world}</gold>"
+  visibility:
+    public: "public"
+    private: "private"
+  validation:
+    empty: "<red>Name cannot be empty.</red>"
+    too-short: "<red>Name is too short.</red> <gray>Minimum: {min}</gray>"
+    too-long: "<red>Name is too long.</red> <gray>Maximum: {max}</gray>"
+    too-many-words: "<red>Use a shorter name.</red> <gray>Maximum words: {maxWords}</gray>"
+    word-too-long: "<red>One of the words is too long.</red> <gray>Max word length: {maxWordLength}</gray>"
+    invalid-characters: "<red>Name contains unsupported characters.</red>"
+    reserved: "<red>This name is reserved.</red>"
+    exact-blocked: "<red>This name is blocked by exact match.</red>"
+    contains-blocked: "<red>This name contains blocked text.</red>"
+    duplicate-public: "<red>Public landmark with this name already exists.</red>"
+    duplicate-private: "<red>You already have a private landmark with this name.</red>"
+
+list:
+  header: "<gold>Landmarks</gold> <gray>Page {page}/{pages}</gray>"
+  entry: "<gray>•</gray> <aqua>{name}</aqua> <gray>[{visibility}]</gray> <gray>in</gray> <gold>{world}</gold>"
+  empty: "<gray>No landmarks to display.</gray>"
+
+navigation:
+  not-found: "<red>No landmark found:</red> <aqua>{name}</aqua>"
+  started: "<green>Navigation started:</green> <aqua>{name}</aqua>"
+  no-active: "<gray>No active navigation route.</gray>"
+  target-missing: "<yellow>Navigation stopped.</yellow> <gray>Landmark was removed:</gray> <aqua>{name}</aqua>"
+  target-other-world: "<yellow>Landmark is in another world:</yellow> <aqua>{name}</aqua> <gray>•</gray> <gold>{world}</gold>"
+  arrived: "<green>Arrived at:</green> <aqua>{name}</aqua>"
+  action-bar: "{arrow} <aqua>{name}</aqua> <gray>•</gray> <gold>{distance}</gold> <gray>blocks</gray>"
+  stopped:
+    manual: "<gray>Navigation stopped.</gray>"
+    arrived: "<green>Arrived at:</green> <aqua>{name}</aqua>"
+    removed: "<yellow>Navigation stopped.</yellow> <gray>Landmark was removed:</gray> <aqua>{name}</aqua>"
+    other-world: "<yellow>Navigation stopped.</yellow> <gray>Landmark is in another world:</gray> <aqua>{name}</aqua>"
+
+sign:
+  create-success: "<green>Sign landmark created:</green> <aqua>{name}</aqua>"
+  create-failure: "<red>Could not register this sign as a landmark.</red>"
+  remove-success: "<gray>Sign landmark removed:</gray> <aqua>{name}</aqua>"
+
+admin:
+  inspect:
+    header: "<gold>Inspection for:</gold> <aqua>{name}</aqua>"
+    entry: "<gray>•</gray> <aqua>{name}</aqua> <gray>[{visibility}]</gray> <gray>owner=</gray><gold>{owner}</gold> <gray>world=</gray><gold>{world}</gold>"
+
+command:
+  common:
+    no-permission: "<red>You do not have permission for this action.</red>"
+    players-only: "<red>This command is available only to players.</red>"
+  path:
+    usage: "<gray>Usage:</gray> <gold>/path</gold>"
+    usage-title: "<gray>PathGuide commands:</gray>"
+    usage-navigation: "<gray>Navigation:</gray>"
+    usage-landmarks: "<gray>Landmarks:</gray>"
+    usage-management: "<gray>Management:</gray>"
+    find-usage: "<gray>Usage:</gray> <gold>/path find <name></gold>"
+    create-usage: "<gray>Usage:</gray> <gold>/path create <name></gold>"
+    remove-usage: "<gray>Usage:</gray> <gold>/path remove <name></gold>"
+    rename-usage: "<gray>Usage:</gray> <gold>/path rename <old> <new></gold>"
+    privacy-usage: "<gray>Usage:</gray> <gold>/path privacy <name> <public|private></gold>"
+    info-usage: "<gray>Usage:</gray> <gold>/path info <name></gold>"
+    list-invalid-page: "<red>Page number must be positive.</red>"
+    list-header: "<gold>Landmarks</gold> <gray>Page {page}/{pages} ({count} total)</gray>"
+    list-entry: "<gray>•</gray> <aqua>{name}</aqua> <gray>[{visibility}]</gray> <gray>in</gray> <gold>{world}</gold>"
+    list-hover:
+      header: "<gold>Landmark</gold> <aqua>{name}</aqua>"
+      owner: "<gray>Owner:</gray> <gold>{owner}</gold>"
+      visibility: "<gray>Visibility:</gray> {visibility}"
+      world: "<gray>World:</gray> <gold>{world}</gold>"
+      coordinates: "<gray>Coords:</gray> <gold>{x}</gold><gray>,</gray> <gold>{y}</gold><gray>,</gray> <gold>{z}</gold>"
+      click: "<yellow>Click to start navigation</yellow>"
+    create-success: "<green>Landmark created:</green> <aqua>{name}</aqua>"
+    remove-success: "<green>Landmark removed:</green> <aqua>{name}</aqua>"
+    rename-success: "<green>Landmark renamed:</green> <aqua>{name}</aqua>"
+    privacy-success: "<green>Visibility updated:</green> <aqua>{name}</aqua> <gray>→</gray> <gray>{visibility}</gray>"
+    info-header: "<gold>Landmark</gold> <aqua>{name}</aqua>"
+    info-line: "<gray>{label}:</gray> <gold>{value}</gold>"
+    info-label:
+      visibility: "Visibility"
+      world: "World"
+      x: "X"
+      y: "Y"
+      z: "Z"
+  pathadmin:
+    usage: "<gray>Usage:</gray> <gold>/pathadmin <reload|updates|remove|inspect></gold>"
+    reload-success: "<green>PathGuide configuration reloaded.</green>"
+    reload-failure: "<red>PathGuide reload was not completed.</red>"
+    remove-usage: "<gray>Usage:</gray> <gold>/pathadmin remove <name></gold>"
+    inspect-usage: "<gray>Usage:</gray> <gold>/pathadmin inspect <name></gold>"
+    remove-success: "<green>Removed landmark:</green> <aqua>{name}</aqua>"
+    remove-ambiguous: "<yellow>Multiple landmarks match this name. Use inspect first.</yellow>"
+    inspect-header: "<gold>Inspection for:</gold> <aqua>{name}</aqua>"
+    inspect-entry: "<gray>•</gray> <aqua>{name}</aqua> <gray>[{visibility}]</gray> <gray>owner=</gray><gold>{owner}</gold> <gray>world=</gray><gold>{world}</gold>"
+    updates-disabled: "<gray>Update checker is disabled.</gray>"
+    updates-not-configured: "<yellow>Update checker is not configured.</yellow>"
+    updates-checking: "<gray>Update check is running. Cached data will be used.</gray>"
+    updates-failed: "<red>Update check error:</red> <gray>{error}</gray>"
+    updates-up-to-date: "<green>PathGuide is up to date.</green>"
+    updates-available: "<yellow>A new PathGuide version is available.</yellow>"
+    updates-up-to-date-detail: "<green>Up to date.</green> <gray>Current:</gray> <gold>{current}</gold> <gray>• Latest:</gray> <gold>{latest}</gold>"
+    updates-available-detail: "<yellow>Update available.</yellow> <gray>Current:</gray> <gold>{current}</gold> <gray>• Latest:</gray> <gold>{latest}</gold> <gray>•</gray> <gold>{url}</gold>"
+
+path-share-sent: "<green>Shared landmark</green> <aqua>{name}</aqua> <green>with</green> <gold>{player}</gold><green>.</green>"
+path-share-received: "<gold>{sender}</gold> <gray>shared a landmark with you. Click to start navigation:</gray>"
+path-share-target-offline: "<red>Player is offline:</red> <gold>{player}</gold>"
+path-share-sender-is-target: "<red>You cannot share a landmark with yourself.</red>"
+path-share-no-permission: "<red>You cannot share this private landmark.</red>"
+path-goto-invalid-coords: "<red>Invalid coordinates.</red> <gray>Usage:</gray> <gold>/path goto <x> <z></gold>"
+path-goto-started: "<green>Navigation started:</green> <aqua>{name}</aqua>"
+path-death-no-location: "<red>No death location recorded yet.</red>"
+path-death-started: "<green>Navigation started:</green> <aqua>{name}</aqua>"
+path-death-display-name: "Death point"
+path-death-other-world: "<yellow>Your death point is in another world:</yellow> <gold>{world}</gold>"
+landmark-description-too-long: "<red>Description is too long.</red> <gray>Maximum: 100 characters.</gray>"
+landmark-info-description: "Description"
+

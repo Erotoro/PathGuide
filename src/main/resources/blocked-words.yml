@@ -1,0 +1,37 @@
+# PathGuide name filtering
+#
+# Add each entry as a separate list item beginning with '-'.
+# Keep this file short, intentional, and specific to your server.
+
+# Enables all filtering rules in this file.
+enabled: true
+
+normalization:
+  # If true, PathGuide strips symbols during comparison checks.
+  # Example:
+  # s-p_a.wn -> spawn
+  strip-symbols-for-comparison: true
+
+# Blocks full exact normalized names only.
+# Example:
+# - spawn blocks only "spawn"
+# - it does not block "spawn east"
+exact:
+  - admin
+  - owner
+  - staff
+
+# Blocks any name containing the listed part.
+# Example:
+# - shop blocks "village shop" and "shop-2"
+contains:
+  - market
+  - bank
+  - shop
+
+# Reserved names are useful for important or system-like names
+# that should stay unavailable to normal landmark creation.
+reserved:
+  - spawn
+  - server
+  - hub

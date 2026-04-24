@@ -1,0 +1,152 @@
+﻿general:
+  prefix: "<gray>[</gray><gold>PathGuide</gold><gray>]</gray> <gray>• </gray>"
+  no-permission: "<red>У вас нет прав для этого действия.</red>"
+  player-only: "<red>Эта команда доступна только игроку.</red>"
+  invalid-usage: "<yellow>Неверное использование команды.</yellow>"
+
+reload:
+  success: "<green>Конфигурация перезагружена.</green>"
+  failure: "<red>Перезагрузка не завершена.</red> <gray>Проверьте консоль.</gray>"
+
+update:
+  no-link: "публичная ссылка на релиз отсутствует"
+  available: "<yellow>Доступна новая версия PathGuide.</yellow>"
+  current-line: "<gray>Текущая:</gray> <gold>{current}</gold>"
+  latest-line: "<gray>Последняя:</gray> <gold>{latest}</gold>"
+  link-line: "<gray>Ссылка:</gray> <gold>{link}</gold>"
+  summary-line: "<gray>Кратко:</gray> <gray>{summary}</gray>"
+  notification:
+    available: "<yellow>Доступно обновление.</yellow> <gray>Текущая:</gray> <gold>{current}</gold> <gray>• Последняя:</gray> <gold>{latest}</gold> <gray>• Ссылка:</gray> <gold>{url}</gold>"
+
+landmark:
+  created: "<green>Ориентир создан:</green> <aqua>{name}</aqua>"
+  removed: "<green>Ориентир удалён:</green> <aqua>{name}</aqua>"
+  renamed: "<green>Ориентир переименован:</green> <aqua>{name}</aqua>"
+  privacy-updated: "<green>Видимость изменена:</green> <aqua>{name}</aqua> <gray>→</gray> <gray>{visibility}</gray>"
+  duplicate-name: "<red>Имя уже занято:</red> <aqua>{term}</aqua>"
+  blocked-name: "<red>Это имя заблокировано правилами сервера.</red>"
+  reserved-name: "<red>Это имя зарезервировано.</red>"
+  invalid-name: "<red>Недопустимое имя ориентира.</red>"
+  not-found: "<red>Ориентир не найден:</red> <aqua>{name}</aqua>"
+  not-found-generic: "<red>Ориентир не найден.</red>"
+  marker-occupied: "<red>Этот маркер уже привязан к другому ориентиру.</red>"
+  max-reached: "<red>Достигнут лимит ориентиров для игрока.</red>"
+  private-disabled: "<yellow>Приватные ориентиры отключены на сервере.</yellow>"
+  create-disabled: "<yellow>Создание ориентиров сейчас отключено.</yellow>"
+  world-blocked: "<yellow>Ориентиры недоступны в мире:</yellow> <gold>{world}</gold>"
+  visibility:
+    public: "публичный"
+    private: "приватный"
+  validation:
+    empty: "<red>Имя не может быть пустым.</red>"
+    too-short: "<red>Имя слишком короткое.</red> <gray>Минимум: {min}</gray>"
+    too-long: "<red>Имя слишком длинное.</red> <gray>Максимум: {max}</gray>"
+    too-many-words: "<red>Слишком много слов в имени.</red> <gray>Максимум слов: {maxWords}</gray>"
+    word-too-long: "<red>Одно из слов слишком длинное.</red> <gray>Максимальная длина слова: {maxWordLength}</gray>"
+    invalid-characters: "<red>Имя содержит недопустимые символы.</red>"
+    reserved: "<red>Это имя зарезервировано.</red>"
+    exact-blocked: "<red>Имя заблокировано точным совпадением.</red>"
+    contains-blocked: "<red>Имя содержит запрещённый фрагмент.</red>"
+    duplicate-public: "<red>Публичный ориентир с таким именем уже существует.</red>"
+    duplicate-private: "<red>У вас уже есть приватный ориентир с таким именем.</red>"
+
+list:
+  header: "<gold>Ориентиры</gold> <gray>Страница {page}/{pages}</gray>"
+  entry: "<gray>•</gray> <aqua>{name}</aqua> <gray>[{visibility}]</gray> <gray>в мире</gray> <gold>{world}</gold>"
+  empty: "<gray>Список ориентиров пуст.</gray>"
+
+navigation:
+  not-found: "<red>Ориентир не найден:</red> <aqua>{name}</aqua>"
+  started: "<green>Маршрут построен:</green> <aqua>{name}</aqua>"
+  no-active: "<gray>Активный маршрут отсутствует.</gray>"
+  target-missing: "<yellow>Навигация остановлена.</yellow> <gray>Ориентир удалён:</gray> <aqua>{name}</aqua>"
+  target-other-world: "<yellow>Ориентир находится в другом мире:</yellow> <aqua>{name}</aqua> <gray>•</gray> <gold>{world}</gold>"
+  arrived: "<green>Вы прибыли к ориентиру:</green> <aqua>{name}</aqua>"
+  action-bar: "{arrow} <aqua>{name}</aqua> <gray>•</gray> <gold>{distance}</gold> <gray>блоков</gray>"
+  stopped:
+    manual: "<gray>Навигация остановлена.</gray>"
+    arrived: "<green>Вы прибыли к ориентиру:</green> <aqua>{name}</aqua>"
+    removed: "<yellow>Навигация остановлена.</yellow> <gray>Ориентир удалён:</gray> <aqua>{name}</aqua>"
+    other-world: "<yellow>Навигация остановлена.</yellow> <gray>Ориентир в другом мире:</gray> <aqua>{name}</aqua>"
+
+sign:
+  create-success: "<green>Ориентир с таблички создан:</green> <aqua>{name}</aqua>"
+  create-failure: "<red>Не удалось зарегистрировать табличку как ориентир.</red>"
+  remove-success: "<gray>Ориентир с таблички удалён:</gray> <aqua>{name}</aqua>"
+
+admin:
+  inspect:
+    header: "<gold>Результат проверки:</gold> <aqua>{name}</aqua>"
+    entry: "<gray>•</gray> <aqua>{name}</aqua> <gray>[{visibility}]</gray> <gray>owner=</gray><gold>{owner}</gold> <gray>world=</gray><gold>{world}</gold>"
+
+command:
+  common:
+    no-permission: "<red>У вас нет прав для этого действия.</red>"
+    players-only: "<red>Эта команда доступна только игроку.</red>"
+  path:
+    usage: "<gray>Использование:</gray> <gold>/path</gold>"
+    usage-title: "<gray>Команды PathGuide:</gray>"
+    usage-navigation: "<gray>Навигация:</gray>"
+    usage-landmarks: "<gray>Ориентиры:</gray>"
+    usage-management: "<gray>Управление:</gray>"
+    find-usage: "<gray>Использование:</gray> <gold>/path find <name></gold>"
+    create-usage: "<gray>Использование:</gray> <gold>/path create <name></gold>"
+    remove-usage: "<gray>Использование:</gray> <gold>/path remove <name></gold>"
+    rename-usage: "<gray>Использование:</gray> <gold>/path rename <old> <new></gold>"
+    privacy-usage: "<gray>Использование:</gray> <gold>/path privacy <name> <public|private></gold>"
+    info-usage: "<gray>Использование:</gray> <gold>/path info <name></gold>"
+    list-invalid-page: "<red>Номер страницы должен быть положительным.</red>"
+    list-header: "<gold>Ориентиры</gold> <gray>Страница {page}/{pages} (всего {count})</gray>"
+    list-entry: "<gray>•</gray> <aqua>{name}</aqua> <gray>[{visibility}]</gray> <gray>в мире</gray> <gold>{world}</gold>"
+    list-hover:
+      header: "<gold>Ориентир</gold> <aqua>{name}</aqua>"
+      owner: "<gray>Владелец:</gray> <gold>{owner}</gold>"
+      visibility: "<gray>Видимость:</gray> {visibility}"
+      world: "<gray>Мир:</gray> <gold>{world}</gold>"
+      coordinates: "<gray>Координаты:</gray> <gold>{x}</gold><gray>,</gray> <gold>{y}</gold><gray>,</gray> <gold>{z}</gold>"
+      click: "<yellow>Нажмите, чтобы начать навигацию</yellow>"
+    create-success: "<green>Ориентир создан:</green> <aqua>{name}</aqua>"
+    remove-success: "<green>Ориентир удалён:</green> <aqua>{name}</aqua>"
+    rename-success: "<green>Ориентир переименован:</green> <aqua>{name}</aqua>"
+    privacy-success: "<green>Видимость изменена:</green> <aqua>{name}</aqua> <gray>→</gray> <gray>{visibility}</gray>"
+    info-header: "<gold>Ориентир</gold> <aqua>{name}</aqua>"
+    info-line: "<gray>{label}:</gray> <gold>{value}</gold>"
+    info-label:
+      visibility: "Видимость"
+      world: "Мир"
+      x: "X"
+      y: "Y"
+      z: "Z"
+  pathadmin:
+    usage: "<gray>Использование:</gray> <gold>/pathadmin <reload|updates|remove|inspect></gold>"
+    reload-success: "<green>Конфигурация PathGuide перезагружена.</green>"
+    reload-failure: "<red>Перезагрузка PathGuide не завершена.</red>"
+    remove-usage: "<gray>Использование:</gray> <gold>/pathadmin remove <name></gold>"
+    inspect-usage: "<gray>Использование:</gray> <gold>/pathadmin inspect <name></gold>"
+    remove-success: "<green>Ориентир удалён:</green> <aqua>{name}</aqua>"
+    remove-ambiguous: "<yellow>Найдено несколько совпадений. Сначала используйте inspect.</yellow>"
+    inspect-header: "<gold>Результат проверки:</gold> <aqua>{name}</aqua>"
+    inspect-entry: "<gray>•</gray> <aqua>{name}</aqua> <gray>[{visibility}]</gray> <gray>owner=</gray><gold>{owner}</gold> <gray>world=</gray><gold>{world}</gold>"
+    updates-disabled: "<gray>Проверка обновлений отключена.</gray>"
+    updates-not-configured: "<yellow>Проверка обновлений не настроена.</yellow>"
+    updates-checking: "<gray>Проверка обновлений выполняется. Используются кэшированные данные.</gray>"
+    updates-failed: "<red>Ошибка проверки обновлений:</red> <gray>{error}</gray>"
+    updates-up-to-date: "<green>Установлена актуальная версия PathGuide.</green>"
+    updates-available: "<yellow>Доступна новая версия PathGuide.</yellow>"
+    updates-up-to-date-detail: "<green>Актуально.</green> <gray>Текущая:</gray> <gold>{current}</gold> <gray>• Последняя:</gray> <gold>{latest}</gold>"
+    updates-available-detail: "<yellow>Доступно обновление.</yellow> <gray>Текущая:</gray> <gold>{current}</gold> <gray>• Последняя:</gray> <gold>{latest}</gold> <gray>•</gray> <gold>{url}</gold>"
+path-share-sent: "<green>Ориентир</green> <aqua>{name}</aqua> <green>отправлен игроку</green> <gold>{player}</gold><green>.</green>"
+path-share-received: "<gold>{sender}</gold> <gray>поделился с вами ориентиром. Нажмите, чтобы начать навигацию:</gray>"
+path-share-target-offline: "<red>Игрок не в сети:</red> <gold>{player}</gold>"
+# TODO: translate
+path-share-sender-is-target: "<red>You cannot share a landmark with yourself.</red>"
+path-share-no-permission: "<red>Вы не можете поделиться этим приватным ориентиром.</red>"
+path-goto-invalid-coords: "<red>Неверные координаты.</red> <gray>Использование:</gray> <gold>/path goto <x> <z></gold>"
+path-goto-started: "<green>Навигация запущена:</green> <aqua>{name}</aqua>"
+path-death-no-location: "<red>Точка смерти ещё не записана.</red>"
+path-death-started: "<green>Навигация запущена:</green> <aqua>{name}</aqua>"
+path-death-display-name: "Точка смерти"
+path-death-other-world: "<yellow>Ваша точка смерти находится в другом мире:</yellow> <gold>{world}</gold>"
+landmark-description-too-long: "<red>Description is too long.</red> <gray>Maximum: 100 characters.</gray>"
+landmark-info-description: "Description"
+
