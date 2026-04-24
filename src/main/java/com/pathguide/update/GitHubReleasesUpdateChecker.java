@@ -44,7 +44,11 @@ public final class GitHubReleasesUpdateChecker implements UpdateChecker {
             throw new IllegalStateException("GitHub latest release response did not contain a tag_name.");
         }
 
-        return new UpdateReleaseInfo(release.tag_name, release.html_url == null ? "" : release.html_url);
+        String releaseUrl = release.html_url;
+        if (releaseUrl == null || releaseUrl.isBlank()) {
+            releaseUrl = "https://github.com/" + settings.githubOwner() + "/" + settings.githubRepository() + "/releases";
+        }
+        return new UpdateReleaseInfo(release.tag_name, releaseUrl);
     }
 
     private static final class GitHubReleaseResponse {

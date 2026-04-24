@@ -14,11 +14,11 @@ public record UpdateSettings(
 
     // Developer-managed update configuration.
     // Keep this out of config.yml so server admins cannot alter update source or endpoints.
-    private static final boolean DEFAULT_ENABLED = false;
+    private static final boolean DEFAULT_ENABLED = true;
     private static final boolean DEFAULT_NOTIFY_ON_JOIN = true;
     private static final UpdateSource DEFAULT_SOURCE = UpdateSource.GITHUB_RELEASES;
-    private static final String DEFAULT_GITHUB_OWNER = "";
-    private static final String DEFAULT_GITHUB_REPOSITORY = "";
+    private static final String DEFAULT_GITHUB_OWNER = "Erotoro";
+    private static final String DEFAULT_GITHUB_REPOSITORY = "PathGuide";
     private static final int DEFAULT_CHECK_INTERVAL_MINUTES = 60;
     private static final int DEFAULT_REQUEST_TIMEOUT_SECONDS = 10;
 

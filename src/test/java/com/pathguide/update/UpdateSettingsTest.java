@@ -10,9 +10,11 @@ class UpdateSettingsTest {
     void usesDeveloperDefaults() {
         UpdateSettings settings = UpdateSettings.defaults();
 
-        assertThat(settings.enabled()).isFalse();
+        assertThat(settings.enabled()).isTrue();
         assertThat(settings.notifyOnJoin()).isTrue();
         assertThat(settings.source()).isEqualTo(UpdateSource.GITHUB_RELEASES);
+        assertThat(settings.githubOwner()).isEqualTo("Erotoro");
+        assertThat(settings.githubRepository()).isEqualTo("PathGuide");
         assertThat(settings.checkIntervalMinutes()).isEqualTo(60);
         assertThat(settings.requestTimeoutSeconds()).isEqualTo(10);
     }
